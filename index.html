@@ -327,7 +327,9 @@
   /* =========================================================
      CONFIG
   ========================================================= */
-  const API_BASE = 'https://api.exchangerate-api.com/v4/latest/';
+  //const API_BASE = 'https://api.exchangerate-api.com/v4/latest/';
+  const API_BASE = `https://er-api.com{fromCurrency}`;
+  
   const CACHE_KEY = 'cc_rate_cache';
   const HISTORY_KEY = 'cc_history';
   const CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
